@@ -7,12 +7,12 @@ ElegantNetworking генерирует логику сериализации в�
 а также классов, реализующих IByteBufSerializable и помеченных аннотацией @ElegantSerializable.
 ```java
 @ElegantPacket
-public class SomePacket implements ClientToServerPacket{
+public class SomePacket implements ClientToServerPacket {
     ...
 }
 
 @ElegantSerializable
-public class SomeData implements IByteBufSerializable{
+public class SomeData implements IByteBufSerializable {
     ...
 }
 ```
@@ -118,4 +118,14 @@ ElegantNetworking умеет сериализовывать такие объе�
 ### Прочие сериализуемые типы
 Примитивы, массивы, енумы, ItemStack, BlockPos, NBT тэги, ResourceLocation, UUID - эти типы просто поддерживаются
 
+
+## Переопределение сериализации
+Иногда вы можете захотеть написать собственную логику сериализации.
+
+Для этого:
+1. Реализуйте в вашем классе `IByteBufSerializable`
+2. Переопределите метод `serialize`
+   + он должен записать байтовое представление вашего класса в ByteBuf аргумент
+3. Создайте конструктор, принимающий ByteBuf
+   + он должен заполнить прочитать данные из ByteBuf аргумента и заполнить ими поля класса
 ## Часто возникающие ошибки
