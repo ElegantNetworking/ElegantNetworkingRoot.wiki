@@ -114,6 +114,14 @@ Forge предоставляет механизм для учета
 ElegantNetworking умеет сериализовывать такие объекты. 
 Конктеный список зависит от версии игры и его можно посмотреть в классе
 `hohserg.elegant.networking.impl.RegistrableSingletonSerializer.RegistryHandler`
+```java
+@ElegantPacket
+public class SomePacket implements ClientToServerPacket {
+  Item someItem;
+  Block someBlock;
+  Fluid someFluid;
+}
+```
 
 ### Прочие сериализуемые типы
 Примитивы, массивы, енумы, ItemStack, BlockPos, NBT тэги, ResourceLocation, UUID - эти типы просто поддерживаются
