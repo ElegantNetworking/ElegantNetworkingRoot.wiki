@@ -50,10 +50,10 @@ ElegantNetworking заостряет ваше внимание на следую
 Каждый элегантный пакет представляет из себя структуру данных, экземплярами которой будет происходить обмен.
 В примере выше показан простой дата-класс с тремя полями.
 Чаще всего не требует что-то сложнее, однако ElegantNetworking позволяет передавать довольно сложные структуры данных.
-Подробнее: [Какие классы могут быть авто-сериализуемыми](./Auto-serialization and what it can.md)
+Подробнее: [Какие классы могут быть авто-сериализуемыми](https://github.com/ElegantNetworking/ElegantNetworkingRoot/wiki/Auto-serialization-and-what-it-can#%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B-%D0%BC%D0%BE%D0%B3%D1%83%D1%82-%D0%B1%D1%8B%D1%82%D1%8C-%D0%B0%D0%B2%D1%82%D0%BE-%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%BC%D0%B8)
 
 В случае, если фреймворк не может передавать определенную структуру данных будет выдана ошибка компиляции.
-Подробнее: [Часто возникающие ошибки](./Auto-serialization and what it can.md)
+Подробнее: [Часто возникающие ошибки](https://github.com/ElegantNetworking/ElegantNetworkingRoot/wiki/Auto-serialization-and-what-it-can#%D0%A7%D0%B0%D1%81%D1%82%D0%BE-%D0%B2%D0%BE%D0%B7%D0%BD%D0%B8%D0%BA%D0%B0%D1%8E%D1%89%D0%B8%D0%B5-%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8)
 
 ### От кого и кому передавать
 Каждый элегантный пакет может реализовать интерфейсы ClientToServerPacket или ServerToClientPacket.
