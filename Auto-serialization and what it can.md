@@ -113,7 +113,7 @@ Forge предоставляет механизм для учета
 различных игровых объектов - предметов, блоков, жидкостей и прочих.
 ElegantNetworking умеет сериализовывать такие объекты. 
 Конктеный список зависит от версии игры и его можно посмотреть в классе
-`hohserg.elegant.networking.impl.RegistrableSingletonSerializer.RegistryHandler`:
+`RegistrableSingletonSerializer.RegistryHandler`:
 + [1.7.10](https://github.com/ElegantNetworking/ElegantNetworking_1.7.10/blob/master/src/main/java/hohserg/elegant/networking/impl/RegistrableSingletonSerializer.java#L72-L86)
 + [1.12](https://github.com/ElegantNetworking/ElegantNetworking_1.12/blob/master/src/main/java/hohserg/elegant/networking/impl/RegistrableSingletonSerializer.java)
 + [1.16](https://github.com/ElegantNetworking/ElegantNetworking_1.16/blob/master/src/main/java/hohserg/elegant/networking/impl/RegistrableSingletonSerializer.java)
